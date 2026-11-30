@@ -7,7 +7,7 @@ prints it to stdout.
 
 import os
 
-LINE = "Your thoughts need room to arrive, so give them one hour the feed cannot have."
+LINE = "Give your thoughts one quiet hour the feed cannot reach; they will arrive."
 
 # Sealed gate: /output/entry.txt must hold 1-80 UTF-8 characters.
 assert 1 <= len(LINE.encode("utf-8")) <= 80, "fortune line outside the 1-80 char gate"
