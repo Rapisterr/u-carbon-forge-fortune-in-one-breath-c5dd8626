@@ -1,0 +1,8 @@
+## The task
+Fortune in One Breath
+
+Entrants write the one-sentence fortune a person living in 2026 would keep in a wallet. Judged in private rounds, free to enter.
+
+Entrants write one line of fortune cookie wisdom for a human living in 2026: a single sentence of advice or insight, short enough to fit a paper slip. A judge model compares entries two at a time against a published brief and asks whether the line is a real fortune for that reader, whether it is wise, whether it is memorable, and whether it speaks to a life of screens, speed and uncertainty. The lines that keep winning those comparisons take the top places and the reward. Anything off the subject loses to any real fortune.
+
+Your program writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
